@@ -1,23 +1,28 @@
-# NutriPao
+# Sitio web para nutricionistas
 
-Sitio web para un consultorio de nutrición. El proyecto reúne la presentación de servicios, el enfoque de atención, la agenda, la ubicación del consultorio y una sección de recetas.
+Un sitio institucional adaptable a consultorios de nutrición. El diseño nació de un proyecto real y esta versión utiliza una identidad visual genérica para mostrar el resultado sin exponer información del consultorio original.
 
-Está desarrollado con HTML, CSS y JavaScript, con una interfaz adaptable a distintos tamaños de pantalla, animaciones con Motion, navegación por teclado y soporte para la preferencia de movimiento reducido.
+## El sitio
 
-## Vista local
+- Presentación profesional, servicios y enfoque de atención.
+- Detalle interactivo de servicios y sección de recetas.
+- Ubicación, agenda de turnos y medios de pago.
+- Navegación responsive, animaciones y soporte para movimiento reducido.
 
-Desde la carpeta del proyecto:
+Desarrollado con HTML, CSS y JavaScript. Las animaciones utilizan Motion y los recursos se sirven de forma local.
+
+## Cómo probarlo
+
+Desde la carpeta del proyecto, con Python instalado:
 
 ```bash
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Abrir http://127.0.0.1:8000 en el navegador.
+Abrir [localhost:8000](http://127.0.0.1:8000). No requiere un backend ni instalar Node.js.
 
-No requiere Node.js ni un backend. Los recursos visuales, las fuentes y el motor de animación se sirven localmente.
+La agenda, la ubicación y los datos de pago son demostrativos; no permiten reservar turnos ni realizar transferencias reales.
 
-## Alcance
+---
 
-Esta es una edición de portfolio de la revisión 0.9.1. Los datos de contacto y pago son demostrativos; la agenda y el mapa no realizan operaciones externas. Se omitieron las fotografías y la firma pendientes de autorización. Las integraciones reales se configuran por separado.
-
-Desarrollo: Mariano Daniel Martínez.
+Mariano Daniel Martínez · [GitHub](https://github.com/martinez-marianodaniel)
