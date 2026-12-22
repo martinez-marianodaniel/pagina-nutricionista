@@ -1,0 +1,5 @@
+/* Generado por npm run recursos con Motion. */
+:root { --abrir: 280ms var(--out); --cambiar: 180ms var(--out); }
+@supports (animation-timing-function: linear(0,1)) {
+    :root { --abrir: 400ms linear(0, 0.2285, 0.5789, 0.8304, 0.9612, 1.0107, 1.0199, 1.0149, 1.008, 1.0031, 1.0007, 1, 1); --cambiar: 300ms linear(0, 0.3398, 0.7352, 0.9337, 0.9986, 1.0093, 1.0061, 1.0024, 1, 1); }
+}

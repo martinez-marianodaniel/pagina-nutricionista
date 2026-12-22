@@ -1,0 +1,9 @@
+.git/
+node_modules/
+.vista-local/
+test-results/
+playwright-report/
+__pycache__/
+.env
+.env.*
+*.log

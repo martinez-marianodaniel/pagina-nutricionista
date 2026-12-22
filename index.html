@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>NutriPao · Sitio de demostración</title>
+    <meta name="description" content="Demostración de un sitio web para un consultorio de nutrición: servicios, agenda y medios de pago.">
+    <meta name="theme-color" content="#fcfaf4">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_AR">
+    <meta property="og:site_name" content="NutriPao">
+    <meta property="og:title" content="NutriPao · Sitio de demostración">
+    <meta property="og:description" content="Demostración de un sitio web para un consultorio de nutrición: servicios, agenda y medios de pago.">
+    <meta property="og:image" content="Imagenes/compartir-pp.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="NutriPao · Consultorio de nutrición. Monograma PP y acuarela de frutas y flores.">
+    <link rel="icon" href="Imagenes/icono-pp.png" sizes="48x48" type="image/png">
+    <link rel="preload" href="fuentes/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="fuentes/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="Imagenes/cosecha-600.webp" as="image" fetchpriority="high" media="(max-width: 880px)">
+    <link rel="preload" href="Imagenes/cosecha-1100.webp" as="image" fetchpriority="high" media="(width > 880px)">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="resortes.css">
+    <script>
+        // Reservar la cabecera compacta solo hasta que pueda inicializarse el menú.
+        document.documentElement.classList.add("preparando");
+        document.addEventListener("DOMContentLoaded", () => document.documentElement.classList.remove("preparando"));
+    </script>
+    <script src="script.js" defer></script>
+    <meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="NutriPao">
+                <span class="monograma" aria-hidden="true"></span>
+                <span class="brand-name">Nutri<i>Pao</i></span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+                <span class="sr-only">Abrir menú</span>
+                <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <nav id="menu-principal" aria-label="Principal">
+                <ul>
+                    <li><a href="#contenido">Inicio</a></li>
+                    <li><a href="#informacion">Sobre mí</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#enfoque">Mi enfoque</a></li>
+                    <li><a href="#consultorio">Consultorio</a></li>
+                    <li><a href="#turnos">Turnos</a></li>
+                    <li><a href="#pago">Pago</a></li>
+                    <li><a href="recetas.html">Recetas</a></li>
+                </ul>
+            </nav>
+            <a class="btn btn-primary header-cta" href="#turnos"><svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#CalendarCheck"/></svg>Ver turnos de ejemplo</a>
+        </div>
+    </header>
+
+    <p class="portfolio-notice" role="note">Proyecto de portfolio · Demostración sin reservas ni pagos reales.</p>
+    <main id="contenido" tabindex="-1">
+        <section class="portada" aria-labelledby="titular">
+            <div class="pliego">
+                <div class="introduccion">
+                    <p class="eyebrow">Demostración de portfolio</p>
+                    <h1 id="titular">Nutrición<br><em>a tu medida<svg class="pincel" aria-hidden="true" viewBox="0 0 280 24" preserveAspectRatio="none">
+                        <path d="M2 18Q103 -6 247 7l28 5-18-1 17 4q-98-12-198 0l-59 6 8-3z"/>
+                        <path d="M36 22Q160 3 279 19Q180 1 36 22"/>
+                    </svg></em></h1>
+                    <p class="bajada">Planes de alimentación personalizados para mejorar tu salud, tus hábitos y tu rendimiento físico.</p>
+                    <div class="acciones">
+                        <a class="btn btn-primary" href="#turnos">Ver turnos de ejemplo <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#ArrowRight"/></svg></a>
+                        <a class="enlace" href="#servicios">Ver servicios <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#ArrowRight"/></svg></a>
+                    </div>
+                    <p class="modalidad">Atención presencial y online por videollamada de Zoom o WhatsApp.</p>
+                </div>
+                <div class="huerto" aria-hidden="true">
+                    <div class="cosecha" data-plano="5">
+                        <div class="pintura"></div>
+                        <div class="pintura azahar" data-giro="-4"></div>
+                        <div class="pintura hoja" data-giro="5"></div>
+                        <div class="pintura baya" data-giro="-12"></div>
+                    </div>
+                    <div class="vuelo" data-plano="19">
+                        <svg viewBox="0 0 180 86"><path d="M2 70C61 90 97 21 67 25S74 106 164 6"/></svg>
+                        <i></i>
+                    </div>
+                </div>
+            </div>
+            <svg class="orilla" aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none">
+                <path d="M0 33Q210 0 513 40T1060 54Q1300 32 1440 0V90H0Z"/>
+                <path d="M0 51Q220 -1 520 46T1040 61Q1300 33 1440 18"/>
+            </svg>
+            <a class="descubrir" href="#informacion">Sobre mí <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#ChevronDown"/></svg></a>
+        </section>
+
+        <section id="informacion" aria-labelledby="presentacion">
+            <div class="pliego">
+                
+                <div class="retrato">
+                    <div class="foto">
+                        <img src="Imagenes/cosecha-1100.webp" width="1100" height="1100" alt="Ilustración de frutas" loading="lazy">
+                    </div>
+                    <i class="ramo lamina" aria-hidden="true"></i>
+                </div>
+                <div class="semblanza">
+                    <p class="eyebrow">Sobre mí</p>
+                    <h2 id="presentacion">Una mirada <em>integral</em></h2>
+                    <p>Este espacio presenta el perfil profesional y el enfoque de un consultorio de nutrición.</p>
+                    <p>La propuesta integra alimentación, actividad física y hábitos saludables.</p>
+                    <p>Hoy combino esa experiencia con la nutrición. Te acompaño a encontrar un equilibrio entre lo que comés, cómo te movés y lo que disfrutás hacer cada día.</p>
+                    <ul class="contact-list">
+                        <li><svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#MapPin"/></svg><a href="#consultorio">Consultorio de demostración</a></li>
+                        <li><svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#MessageCircle"/></svg><a href="#turnos">Contacto de ejemplo</a></li>
+                    </ul>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="servicios" aria-labelledby="titulo-servicios">
+            <div class="pliego">
+                <div class="indice">
+                    <p class="eyebrow">Acompañamiento</p>
+                    <h2 id="titulo-servicios">Servicios</h2>
+                </div>
+                <p class="intro-servicios">¿Querés cambiar tus hábitos, acompañar tu entrenamiento o conocer tu composición corporal? Partimos de tus objetivos y adaptamos la propuesta a tu rutina.</p>
+                <ul class="servicios-lista">
+                    <li>
+                        <button type="button" class="servicio-trigger" disabled aria-haspopup="dialog" data-servicio="plan">
+                            <i class="lamina" aria-hidden="true"></i>
+                            <span>Planes de alimentación personalizados</span>
+                        </button>
+                        <div class="detalle">
+                            <p>En la consulta individual revisamos tu historia, tus hábitos y tus objetivos. Armamos un plan a tu medida, tanto si venís por iniciativa propia como si te derivó un profesional de la salud.</p>
+                            <h4>¿Qué te llevás?</h4>
+                            <ul>
+                                <li>Un plan de alimentación que podés incorporar de a poco.</li>
+                                <li>Recomendaciones prácticas para empezar por los cambios más importantes en tu caso.</li>
+                                <li>Un recetario personalizado.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <button type="button" class="servicio-trigger" disabled aria-haspopup="dialog" data-servicio="deportiva">
+                            <i class="lamina" aria-hidden="true"></i>
+                            <span>Nutrición deportiva</span>
+                        </button>
+                        <div class="detalle">
+                            <p>¿Cómo comés los días que entrenás o competís? Revisamos tu rutina, tus horarios y tu calendario de competencias para planificar la alimentación según tu deporte.</p>
+                            <h4>¿Qué te llevás?</h4>
+                            <ul>
+                                <li>Un plan adaptado a tu disciplina, tus entrenamientos y tus objetivos.</li>
+                                <li>Estrategias para acompañar tu rendimiento y recuperación.</li>
+                                <li>Un recetario y herramientas para organizar las comidas según tus horarios deportivos.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <button type="button" class="servicio-trigger" disabled aria-haspopup="dialog" data-servicio="educacion">
+                            <i class="lamina" aria-hidden="true"></i>
+                            <span>Mejora de hábitos alimentarios</span>
+                        </button>
+                        <div class="detalle">
+                            <p>Elegimos pequeños cambios que puedas sostener en tu día a día. Aprendés qué aportan los nutrientes y cómo combinar alimentos variados sin restricciones innecesarias.</p>
+                            <h4>¿Qué te llevás?</h4>
+                            <ul>
+                                <li>Herramientas para incorporar nuevos hábitos a tu rutina.</li>
+                                <li>Educación alimentaria y recomendaciones para mejorar tu relación con la comida.</li>
+                                <li>Ideas para sumar movimiento a tu vida cotidiana.</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <button type="button" class="servicio-trigger" disabled aria-haspopup="dialog" data-servicio="composicion">
+                            <i class="lamina" aria-hidden="true"></i>
+                            <span>Antropometría y composición corporal</span>
+                        </button>
+                        <div class="detalle">
+                            <p>El peso por sí solo no te dice cómo cambia tu cuerpo. Para estimar la composición corporal y orientar tu alimentación y tu entrenamiento, trabajo con dos métodos.</p>
+                            <details>
+                                <summary>Antropometría ISAK®</summary>
+                                <p>Sigo un protocolo estandarizado para medir el peso, la talla, los perímetros, los diámetros óseos y los pliegues cutáneos.</p>
+                                
+                                <p>Con esas medidas se puede estimar la distribución de cinco componentes corporales (masa muscular, grasa, ósea, residual y piel). El informe nos da un punto de partida para evaluar los cambios a lo largo del tiempo.</p>
+                            </details>
+                            <details>
+                                <summary>Evaluación por bioimpedancia</summary>
+                                <p>Una balanza especial hace pasar una corriente eléctrica de muy baja intensidad, imperceptible. A partir de la resistencia que ofrecen los tejidos, el equipo estima tu composición corporal.</p>
+                                <p>Además del peso, el informe incluye estimaciones de estos indicadores.</p>
+                                <ul>
+                                    <li>Cantidad y porcentaje de grasa corporal.</li>
+                                    <li>Masa muscular.</li>
+                                    <li>Agua corporal.</li>
+                                </ul>
+                                <p>La hidratación y las condiciones de medición pueden afectar los resultados.</p>
+                            </details>
+                            <h4>Seguimiento e interpretación</h4>
+                            <p>Revisamos tu informe en conjunto. Comparamos los resultados de cada control con los anteriores para decidir si conviene ajustar tu planificación nutricional.</p>
+                            <h4>¿Qué método te conviene?</h4>
+                            <p>Depende de tus objetivos y de lo que necesitemos evaluar. La antropometría permite un análisis detallado, muy útil en el deporte. La bioimpedancia es práctica para hacer controles periódicos, por ejemplo, para seguir los cambios en la masa grasa o muscular.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="enfoque" aria-labelledby="titulo-enfoque">
+            <div class="pliego">
+                <div class="filosofia">
+                    <h2 id="titulo-enfoque">Mi <em>enfoque</em></h2>
+                    <p>Para que un cambio dure, tiene que tener sentido para vos. Por eso, antes de armar un plan, quiero conocer cómo es un día en tu vida.</p>
+                    <i class="lamina" aria-hidden="true"></i>
+                </div>
+                <ol class="principios">
+                    <li>
+                        <h3>Sin restricciones innecesarias</h3>
+                        <p>En lugar de armar listas de alimentos prohibidos, trabajamos para que puedas elegir qué comer sin culpa ni miedo.</p>
+                    </li>
+                    <li>
+                        <h3>Una alimentación posible</h3>
+                        <p>Tenemos en cuenta tus horarios, tus costumbres y lo que te gusta comer para que el plan encaje en tu rutina.</p>
+                    </li>
+                    <li>
+                        <h3>Movimiento y entrenamiento</h3>
+                        <p>Si hacés actividad física por placer o competís, organizamos tus comidas en función de tu entrenamiento y tu recuperación.</p>
+                    </li>
+                    <li>
+                        <h3>Educación para la autonomía</h3>
+                        <p>Te explico el porqué de cada cambio para que puedas reconocer mitos y tomar tus propias decisiones.</p>
+                    </li>
+                    <li>
+                        <h3>Tu punto de partida</h3>
+                        <p>Definimos qué querés lograr y por dónde empezar según tus necesidades y el tiempo que tenés.</p>
+                    </li>
+                    <li>
+                        <h3>Una mirada integral</h3>
+                        <p>También hablamos de cómo descansás, cómo te organizás y qué lugar ocupan tu entorno y tus emociones en tu alimentación.</p>
+                    </li>
+                    <li>
+                        <h3>En cada etapa de la vida</h3>
+                        <p>Acompaño a personas de distintas edades, con o sin patologías, y a deportistas. Adaptamos el plan al momento que estás viviendo.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="consultorio" aria-labelledby="titulo-consultorio">
+            <div class="pliego">
+                <div class="consultorio-card">
+                    <p class="eyebrow">Atención presencial</p>
+                    <h2 id="titulo-consultorio">El <em>consultorio</em></h2>
+                    <p>Un espacio pensado para tu consulta, con tiempo para evaluar, planificar y acompañarte en el proceso.</p>
+                    <address>
+                        <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#MapPin"/></svg>
+                        <strong>Consultorio de ejemplo</strong>
+                        <a class="consultorio-direccion" href="#consultorio">Ubicación de ejemplo</a>
+                    </address>
+                    <div class="accesos">
+                        <button type="button" class="desplegar" aria-expanded="false" aria-controls="mapa" hidden>
+                            <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#MapPin"/></svg><span>Ver mapa</span><svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#ChevronDown"/></svg>
+                        </button>
+                        <a class="salida" href="mapa-demo.html">Ubicación de ejemplo <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#ArrowRight"/></svg></a>
+                    </div>
+                    <div id="mapa" hidden>
+                        <iframe data-src="mapa-demo.html" title="Mapa del consultorio en Consultorio de ejemplo" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        <button type="button" class="accion-panel">Recargar mapa</button>
+                    </div>
+                </div>
+                <div class="interior">
+                    <picture>
+                        <img class="consultorio-foto" src="Imagenes/mesa-720.webp" width="720" height="576" loading="lazy" alt="Ilustración de alimentos">
+                    </picture>
+                    <i class="lamina ramo" aria-hidden="true"></i>
+                </div>
+            </div>
+        </section>
+
+        <section id="turnos" tabindex="-1" aria-labelledby="titulo-turnos">
+            <div class="pliego">
+                <div>
+                    <p class="eyebrow"><svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#CalendarCheck"/></svg> Agenda online</p>
+                    <h2 id="titulo-turnos">Turnos</h2>
+                </div>
+                <div class="consulta">
+                    <p>Consultá los días y horarios en Calendly para tu <strong>consulta presencial de 45 minutos</strong>. Si tenés alguna duda sobre la atención online, <a href="#turnos">consultá el ejemplo de contacto</a>.</p>
+                    <div class="accesos agenda-directa">
+                        <button type="button" class="desplegar" aria-expanded="false" aria-controls="agenda" hidden>
+                            <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#CalendarCheck"/></svg><span>Ver agenda</span><svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#ChevronDown"/></svg>
+                        </button>
+                        <a class="salida" href="agenda-demo.html">Agenda de ejemplo <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#ArrowRight"/></svg></a>
+                    </div>
+                </div>
+                <div id="agenda" hidden>
+                    <p role="status" aria-atomic="true"></p>
+                    <button type="button" class="accion-panel">Ocultar agenda</button>
+                    <div class="calendly-container">
+                        <div class="calendly-inline-widget" data-auto-load="false" data-url=""></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pago" aria-labelledby="titulo-pago">
+            <div class="pliego">
+                <div class="section-heading">
+                    <h2 id="titulo-pago">Medios de <em>pago</em></h2>
+                    <p>Datos de ejemplo · No realizar transferencias</p>
+                </div>
+                <div class="pago-grid">
+                    <article class="pago-card">
+                        <div class="pago-item">
+                            <img src="Imagenes/galicia-120.png" loading="lazy" alt="" width="48" height="48" class="logo-pequeno">
+                            <h3>Banco Galicia</h3>
+                        </div>
+                        <div class="dato-pago">
+                            <span>CBU</span>
+                            <p>CBU-DEMO-NO-VALIDO</p>
+                            <button type="button" class="btn-copy" hidden data-copy="CBU-DEMO-NO-VALIDO">Copiar</button>
+                            <div class="sr-only" role="status"></div>
+                        </div>
+                        <div class="dato-pago">
+                            <span>Alias</span>
+                            <p>ALIAS-DEMO-NO-VALIDO</p>
+                            <button type="button" class="btn-copy" hidden data-copy="ALIAS-DEMO-NO-VALIDO">Copiar</button>
+                            <div class="sr-only" role="status"></div>
+                        </div>
+                    </article>
+                    <article class="pago-card">
+                        <div class="pago-item">
+                            <img src="Imagenes/mercado-120.png" loading="lazy" alt="" width="48" height="48" class="logo-pequeno">
+                            <h3>Mercado Pago</h3>
+                        </div>
+                        <div class="dato-pago">
+                            <span>CVU</span>
+                            <p>CVU-DEMO-NO-VALIDO</p>
+                            <button type="button" class="btn-copy" hidden data-copy="CVU-DEMO-NO-VALIDO">Copiar</button>
+                            <div class="sr-only" role="status"></div>
+                        </div>
+                        <div class="dato-pago">
+                            <span>Alias</span>
+                            <p>ALIAS-DEMO-NO-VALIDO</p>
+                            <button type="button" class="btn-copy" hidden data-copy="ALIAS-DEMO-NO-VALIDO">Copiar</button>
+                            <div class="sr-only" role="status"></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <svg class="orilla" aria-hidden="true" viewBox="0 0 1440 90" preserveAspectRatio="none">
+            <path d="M0 50Q230 86 495 42T1020 40Q1290 82 1440 24V90H0Z"/>
+            <path d="M0 32Q225 92 495 36T1020 32Q1290 74 1440 8"/>
+        </svg>
+        <div class="footer-inner">
+            <div>
+                <a class="brand-name" href="index.html"><span class="monograma" aria-hidden="true"></span>Nutri<i>Pao</i></a>
+                <p>NutriPao · Nutrición</p>
+            </div>
+            <div>
+                <p class="eyebrow">Consultorio</p>
+                <a href="#consultorio">Consultorio de ejemplo<br>Ubicación de ejemplo</a>
+            </div>
+            <div>
+                <p class="eyebrow">Redes sociales</p>
+                <div class="social-media">
+                    <a href="#contenido">
+                        <img src="Imagenes/instagram-72.png" width="24" height="24" loading="lazy" alt="">Instagram
+                    </a>
+                    <a href="#contenido">
+                        <img src="Imagenes/facebook-72.png" width="24" height="24" loading="lazy" alt="">Facebook
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="colofon">
+            <p>&copy; 2026 NutriPao · Todos los derechos reservados</p>
+            <a href="#contenido">Volver arriba <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#ArrowRight"/></svg></a>
+        </div>
+    </footer>
+
+    <dialog class="modal" id="modal-servicios" aria-labelledby="modal-servicio-titulo">
+        <div class="modal-card">
+            <div class="modal-bar">
+                <button type="button" class="modal-close" aria-label="Cerrar" autofocus>
+                    <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#X"/></svg>
+                </button>
+            </div>
+            <div class="muestra" aria-hidden="true">
+                <i class="lamina" data-fruta="0"></i><i class="lamina" data-fruta="1"></i><i class="lamina" data-fruta="2"></i><i class="lamina" data-fruta="3"></i>
+            </div>
+            <div aria-live="polite" aria-atomic="true">
+                <p class="eyebrow" id="orden"></p>
+                <h3 id="modal-servicio-titulo"></h3>
+            </div>
+            <div class="detalle" id="modal-servicio-aviso"></div>
+            <div class="recorrido">
+                <button type="button" aria-label="Servicio anterior"><svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#ArrowRight"/></svg> Anterior</button>
+                <button type="button" aria-label="Servicio siguiente">Siguiente <svg class="icon" aria-hidden="true"><use href="Imagenes/iconos.svg#ArrowRight"/></svg></button>
+            </div>
+        </div>
+    </dialog>
+
+</body>
+</html>
