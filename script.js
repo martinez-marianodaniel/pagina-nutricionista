@@ -202,6 +202,14 @@ document.addEventListener("DOMContentLoaded", function () {
 
         function loadAgenda() {
             if (["loading", "ready"].includes(agenda.dataset.state)) return;
+            if (widget.dataset.demoSrc) {
+                const frame = document.createElement("iframe");
+                frame.src = widget.dataset.demoSrc;
+                frame.title = "Agenda de demostración";
+                widget.replaceChildren(frame);
+                announce("ready", "Agenda de demostración cargada.");
+                return;
+            }
             announce("loading", "Cargando la agenda…");
             slow = setTimeout(() => {
                 status.textContent = "La agenda está tardando. También podés abrirla en Calendly.";
