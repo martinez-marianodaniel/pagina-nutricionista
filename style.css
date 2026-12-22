@@ -110,7 +110,7 @@ main :is(a, button) { scroll-margin-top: calc(var(--header) + 8px); }
     flex: none;
     width: clamp(60px,4.9vw,78px);
     aspect-ratio: 1;
-    background: url("Imagenes/monograma-pp.webp") center / cover no-repeat;
+    background: url("Imagenes/logo-demo.svg") center / cover no-repeat;
     border-radius: 50%;
 }
 .brand .monograma { mix-blend-mode: multiply; }
@@ -1213,3 +1213,6 @@ footer .monograma { width: clamp(60px, 5.8vw, 90px); margin-right: 12px; }
 
 /* Portfolio */
 .portfolio-notice { margin: 0; padding: .65rem 1rem; text-align: center; font-size: .85rem; color: #245049; background: #e6efe8; }
+
+/* Agenda local de demostración */
+.calendly-inline-widget[data-demo-src] { height: 260px; }
